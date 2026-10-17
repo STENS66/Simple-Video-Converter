@@ -1,4 +1,4 @@
-# Simple-Video-Converter - Version 1.9
+# Simple-Video-Converter - Version 2.0
 **Available on Microsoft Store (Windows) • Coming soon to the Snap Store (Linux)**
 
 # Copyright © Gaëtan Sencie 2025-2026
@@ -51,11 +51,12 @@ The "**Simple-Video-Converter**" application offers a clear user interface and r
 * **Multi-stream & Batch Control:** `Right-click` to manage multiple audio tracks and subtitles, or quickly toggle specific languages and codecs for the entire queue.
 * Reorder files in the list for precise sequential processing.
 * Remove unwanted files from the list before conversion.
-* **In-Line Technical Details & HTML Reports:** Instantly view crucial stream tags (e.g., `[1920x1080, 5000 kbps]`) directly in the selection dialog, or open a rich, scrollable HTML information report for massive MKV files.
+* **In-Line Technical Details, Smart Bitrate Estimation & HTML Reports:** Instantly view crucial stream tags (e.g., `[1920x1080, 5000 kbps]`) directly in the selection dialog, or open a rich, scrollable HTML information report for massive MKV files. Features a 4-stage bitrate detection engine that automatically calculates and flags mathematical estimates (e.g., `~3480 kbps (estimated)`) when native stream metadata is missing.
 
 **Customizable Output Options**:
-* **Output Directory**: Easily choose the folder where your converted videos will be saved.
+* **Output Directory & Quick Access**: Easily choose the folder where your converted videos will be saved, and open it at any time in your native system file explorer with a single click via the dedicated quick-open folder button.
 * **Output Formats**: Convert your videos to popular formats such as MKV, MP4, AVI, and WebM.
+* **Smart "Keep Original Format" Mode**: Process heterogeneous batch queues (e.g., a mix of `.mp4`, `.mkv`, `.webm`, and `.avi`) in a single pass while dynamically retaining each source file's native extension. Includes on-the-fly per-file codec validation, silent subtitle fallback (`mov_text` / `webvtt`), and fail-fast 2-pass pre-validation to prevent wasted CPU cycles.
 
 **Advanced Video Control & Hardware**:
 
@@ -65,10 +66,10 @@ The "**Simple-Video-Converter**" application offers a clear user interface and r
 
 **Accuracy & Technology:** The system utilizes FFmpeg's 2-pass encoding mode. You can expect an accuracy of 92% to 98% relative to the requested target (e.g., for a 100 MB request, the final file will generally be between 92 and 98 MB). This safety margin ensures that the set limit is never exceeded, adapting to the dynamic constraints of the scenes, the container, and the audio.
 
-* **Universal "Copy" Mode (Passthrough):** Ability to instantly remux or extract audio and subtitle streams without re-encoding the video track. Achieves lightning-fast speeds (64x to 68x) with absolute zero quality loss.
+* **Universal "Copy" Mode (Passthrough) with Smart UI Lock:** Ability to instantly remux or extract audio and subtitle streams without re-encoding the video track. Achieves lightning-fast speeds (64x to 68x) with absolute zero quality loss. Automatically locks and grays out resolution scaling options when active (preventing filter conflicts) and restores your previous resolution settings when switching back to an encoder.
 * **Advanced Hardware Detection**: The application automatically identifies available hardware (NVIDIA GPU, AMD, Intel) and adapts encoding options accordingly.
 * **Video Codecs**: Extensive support including H.264, HEVC, VP9, Xvid, and the addition of **AV1 support** (for compatible hardware).
-* **Dynamic Codec Management**: Smart detection of available codecs based on the FFmpeg version (embedded or GPL).
+* **Dynamic Codec Management**: Smart detection of available codecs based on the FFmpeg version (embedded or GPL), backed by compatibility rules aligned with modern ISO/FFmpeg standards (such as native Opus in MP4, and VP9/Vorbis in MKV).
 * **Video Quality**: Adjust quality with the Constant Rate Factor (CRF) or define a specific bitrate.
 * **Encoding Presets**: Apply presets (ultrafast, medium, veryslow, etc.) to balance speed and file size.
 * **Resolution**: Resize your videos (1080p, 720p, etc.) or define a custom resolution.
@@ -79,7 +80,8 @@ The "**Simple-Video-Converter**" application offers a clear user interface and r
 * **Audio Bitrate**: Define a specific bitrate to control sound quality.
 
 **File Conflict Management**:
-* Choose automatic action: ask, overwrite, skip, or rename the new file.
+* **Choose automatic action:** ask, overwrite, skip, or rename the new file.
+* **Strict Anti-Overwrite Protection:** Automatically neutralizes the global "Overwrite" rule and forces a `_converted` suffix if the output path collides with the exact source file path (using case-insensitive absolute path matching), guaranteeing your original files are never corrupted.
 
 **Automation and Convenience**:
 * **Automated Power Management:** Tell your PC to Sleep, Hibernate, or Shut down after completing a long queue. Includes a 60-second cancelable safety countdown and smart session resets to prevent accidental shutdowns.
@@ -97,7 +99,8 @@ The "**Simple-Video-Converter**" application offers a clear user interface and r
 * **Smart Settings**: To avoid errors, the application offers pre-configured settings and value ranges adapted to each codec.
 * **Visual Themes**: Customize your experience with 4 themes: **Light** (default), **Dark**, and the new **Neon** and **Cyberpunk** themes.
 * **Intuitive Guidance**: Explanatory tooltips on every option.
-* **Fixes**: Improved interface and text for clarity and stability.
+* **Smart Window Restoration & Dialog Centering**: Automatically restores the main window's exact prior state (windowed or maximized) before displaying completion popups if minimized to the taskbar, while keeping automated post-queue actions (like Shutdown) completely silent.
+* **Clean Error Reporting**: User-friendly, localized error dialogs that separate clear explanations from raw system exceptions (neatly tucked inside a collapsible "Details" panel) and eliminate raw HTML character entities on complex file paths.
 
 ## Licenses and FFmpeg Codecs
 
@@ -183,11 +186,11 @@ Developed by **Gaëtan Sencie**, Python developer.
 
 **Simple-Video-Converter** is officially available on the **Microsoft Store**, **GitHub**, and the **Snap Store**, ensuring reliable and validated distribution.
 
-**Keywords**: video conversion, video compression, target size, 2-pass encoding, file size reduction, Discord limit, FFmpeg, FFprobe, privacy, offline application, data security, hardware acceleration, NVENC, Quick Sync, AMF, video codecs, AV1, MKV, MP4, AVI, WebM, Windows 10, Windows 11, Linux, Ubuntu, Snap Store, Python, GUI, video remuxing, video passthrough, stream extractor, batch video reorder, FFmpeg GUI, space reduction tracker, multi-selection queue.
+**Keywords**: video conversion, video compression, target size, 2-pass encoding, file size reduction, Discord limit, FFmpeg, FFprobe, privacy, offline application, data security, hardware acceleration, NVENC, Quick Sync, AMF, video codecs, AV1, MKV, MP4, AVI, WebM, Windows 10, Windows 11, Linux, Ubuntu, Snap Store, Python, GUI, video remuxing, video passthrough, stream extractor, batch video reorder, FFmpeg GUI, space reduction tracker, multi-selection queue, keep original format, heterogeneous batch processing, bitrate estimation, anti-overwrite protection.
 
 ---
 
-# Simple-Video-Converter - Version 1.9
+# Simple-Video-Converter - Version 2.0
 **Disponible sur le Microsoft Store (Windows) • Prochainement disponible sur le Snap Store (Linux)**
 
 # Copyright © Gaëtan Sencie 2025-2026
@@ -235,11 +238,12 @@ L'application "**Simple-Video-Converter**" propose une interface utilisateur cla
 * **Contrôle Multi-flux & par Lot :** Faites un `clic droit` pour gérer les différentes pistes audio et sous-titres, ou activez/désactivez rapidement des langues et codecs spécifiques pour toute la file d'attente.
 * Réorganisez l'ordre des fichiers dans la liste pour un traitement séquentiel précis.
 * Supprimez les fichiers indésirables de la liste avant la conversion.
-* **Détails Techniques Intégrés & Rapports HTML :** Visualisez instantanément les tags cruciaux (ex: `[1920x1080, 5000 kbps]`) dans la fenêtre de sélection, ou ouvrez un rapport d'informations HTML riche et défilant pour les gros fichiers MKV.
+* **Détails Techniques Intégrés, Estimation Intelligente du Bitrate & Rapports HTML :** Visualisez instantanément les tags cruciaux (ex: `[1920x1080, 5000 kbps]`) dans la fenêtre de sélection, ou ouvrez un rapport d'informations HTML riche et défilant pour les gros fichiers MKV. Intègre un moteur de détection de bitrate en 4 étapes qui calcule et signale automatiquement les estimations mathématiques (ex: `~3480 kbps (estimé)`) lorsque les métadonnées natives sont absentes.
 
 **Options de sortie personnalisables** :
-* **Répertoire de sortie** : Choisissez facilement le dossier où vos vidéos converties seront sauvegardées.
+* **Répertoire de sortie & Accès Rapide** : Choisissez facilement le dossier où vos vidéos converties seront sauvegardées, et ouvrez-le à tout moment dans votre explorateur de fichiers système en un seul clic grâce au bouton d'accès rapide dédié.
 * **Formats de sortie** : Convertissez vos vidéos vers les formats populaires tels que MKV, MP4, AVI et WebM.
+* **Mode Intelligent "Conserver le format d'origine"** : Traitez des files d'attente hétérogènes (ex: un mix de `.mp4`, `.mkv`, `.webm` et `.avi`) en une seule passe tout en conservant dynamiquement l'extension native de chaque fichier source. Inclut une validation des codecs à la volée fichier par fichier, un repli automatique des sous-titres (`mov_text` / `webvtt`) et une pré-validation *Fail-Fast* en mode 2-passes pour éviter tout gaspillage CPU.
 
 **Contrôle avancé de la vidéo & Hardware** :
 
@@ -249,10 +253,10 @@ L'application "**Simple-Video-Converter**" propose une interface utilisateur cla
 
 **Précision & Technologie :** Le système utilise le mode d'encodage en double passe (2-pass) de FFmpeg. Vous pouvez vous attendre à une précision de 92 % à 98 % par rapport à la cible demandée (ex: pour une demande de 100 Mo, le fichier final pèsera généralement entre 92 et 98 Mo). Cette marge garantit de ne jamais dépasser le plafond fixé, en s'adaptant aux contraintes dynamiques des scènes, du conteneur et de l'audio.
 
-* **Mode "Copie" Universel (Passthrough) :** Permet de réincorporer ou d'extraire instantanément des pistes audio et des sous-titres sans ré-encoder la piste vidéo. Atteint des vitesses foudroyantes (64x à 68x) avec une perte de qualité absolument nulle.
+* **Mode "Copie" Universel (Passthrough) avec Verrouillage UI Intelligent :** Permet de réincorporer ou d'extraire instantanément des pistes audio et des sous-titres sans ré-encoder la piste vidéo. Atteint des vitesses foudroyantes (64x à 68x) avec une perte de qualité absolument nulle. Désactive et grise automatiquement les options de redimensionnement lorsqu'il est actif (évitant tout conflit de filtres) et restaure vos paramètres de résolution précédents dès le retour à un encodeur.
 * **Détection Hardware Avancée** : L'application identifie automatiquement le matériel disponible (GPU NVIDIA, AMD, Intel) et adapte les options d'encodage en conséquence.
 * **Codecs vidéo** : Support étendu incluant H.264, HEVC, VP9, Xvid et l'ajout du **support AV1** (pour les matériels compatibles).
-* **Gestion dynamique des codecs** : Détection intelligente des codecs disponibles selon la version de FFmpeg (embarquée ou GPL).
+* **Gestion dynamique des codecs** : Détection intelligente des codecs disponibles selon la version de FFmpeg (embarquée ou GPL), appuyée par des règles de compatibilité alignées sur les standards ISO/FFmpeg actuels (support natif de l'Opus dans le MP4, et du VP9/Vorbis dans le MKV).
 * **Qualité vidéo** : Ajustez la qualité avec le facteur de qualité constant (CRF) ou définissez un bitrate spécifique.
 * **Presets d'encodage** : Appliquez des presets (ultrafast, medium, veryslow, etc.) pour équilibrer vitesse et taille.
 * **Résolution** : Redimensionnez vos vidéos (1080p, 720p, etc.) ou définissez une résolution personnalisée.
@@ -264,6 +268,7 @@ L'application "**Simple-Video-Converter**" propose une interface utilisateur cla
 
 **Gestion des conflits de fichiers** :
 * Choisissez l'action automatique : demander, écraser, ignorer ou renommer le nouveau fichier.
+* **Protection Anti-Écrasement Stricte :** Neutralise automatiquement la règle d'écrasement global ("Écraser") et force l'ajout du suffixe `_converted` si le chemin de destination entre en collision exacte avec le fichier source (comparaison absolue insensible à la casse), garantissant qu'aucun fichier original ne soit jamais corrompu.
 
 **Automatisation et commodité** :
 * **Gestion Automatisée de l'Alimentation :** Programmez votre PC pour se mettre en Veille, Hibernation ou s'Éteindre à la fin d'une longue file d'attente. Inclut un compte à rebours de **sécurité de 60 secondes** annulable et une réinitialisation intelligente à chaque session pour éviter les accidents.
@@ -281,7 +286,8 @@ L'application "**Simple-Video-Converter**" propose une interface utilisateur cla
 * **Réglages Intelligents** : Pour éviter les erreurs, l'application propose des réglages pré-configurés et des plages de valeurs adaptées à chaque codec.
 * **Thèmes Visuels** : Personnalisez votre expérience avec 4 thèmes : **Clair** (défaut), **Sombre**, et les nouveaux thèmes **Neon** et **Cyberpunk**.
 * **Guidage Intuitif** : Info-bulles (tooltips) explicatives sur chaque option.
-* **Corrections** : Interface et textes améliorés pour plus de clarté et de stabilité.
+* **Restauration Intelligente & Centrage des Boîtes de Dialogue** : Restaure automatiquement l'état exact de la fenêtre principale (fenêtré ou maximisé) avant d'afficher le bilan de fin si l'application était réduite dans la barre des tâches, tout en respectant le silence complet des actions automatisées (comme l'extinction du PC).
+* **Rapports d'Erreurs Épurés** : Boîtes de dialogue d'erreur claires et traduites qui séparent l'explication utilisateur des exceptions brutes du système (rangées proprement dans un volet déroulant "Détails") et éliminent les problèmes d'entités de caractères HTML sur les chemins complexes.
 
 ## Licences et Codecs FFmpeg
 
@@ -369,4 +375,4 @@ Développé par **Gaëtan Sencie**, développeur Python.
 
 **Simple-Video-Converter** est officiellement disponible sur le **Microsoft Store**, **GitHub** et le **Snap Store**, garantissant une diffusion fiable et validée.
 
-**Mots-clés** : conversion vidéo, compression vidéo, taille cible, encodage 2-passes, réduction de taille, limite Discord, FFmpeg, FFprobe, confidentialité, application hors ligne, sécurité des données, accélération matérielle, NVENC, Quick Sync, AMF, codecs vidéo, AV1, MKV, MP4, AVI, WebM, Windows 10, Windows 11, Linux, Ubuntu, Snap Store, Python, GUI, remuxing vidéo, passthrough vidéo, extraction de flux, réordonnancement par lot, interface graphique FFmpeg, calcul de gain d'espace, file d'attente.
+**Mots-clés** : conversion vidéo, compression vidéo, taille cible, encodage 2-passes, réduction de taille, limite Discord, FFmpeg, FFprobe, confidentialité, application hors ligne, sécurité des données, accélération matérielle, NVENC, Quick Sync, AMF, codecs vidéo, AV1, MKV, MP4, AVI, WebM, Windows 10, Windows 11, Linux, Ubuntu, Snap Store, Python, GUI, remuxing vidéo, passthrough vidéo, extraction de flux, réordonnancement par lot, interface graphique FFmpeg, calcul de gain d'espace, file d'attente, conserver le format d'origine, traitement par lots hétérogène, estimation bitrate, protection anti-écrasement.
