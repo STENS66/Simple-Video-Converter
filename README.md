@@ -1,5 +1,5 @@
 # Simple-Video-Converter - Version 2.0
-**Available on Microsoft Store (Windows) • Coming soon to the Snap Store (Linux)**
+**Available on Microsoft Store (Windows) • Available on Snap Store (Linux)**
 
 # Copyright © Gaëtan Sencie 2025-2026
 # All Rights Reserved.
@@ -191,7 +191,7 @@ Developed by **Gaëtan Sencie**, Python developer.
 ---
 
 # Simple-Video-Converter - Version 2.0
-**Disponible sur le Microsoft Store (Windows) • Prochainement disponible sur le Snap Store (Linux)**
+**Disponible sur le Microsoft Store (Windows) • Disponible sur le Snap Store (Linux)**
 
 # Copyright © Gaëtan Sencie 2025-2026
 # Tous droits réservés.
