@@ -100,7 +100,7 @@ Desktop application designed for:
 - **Strict Anti-Overwrite Protection:** Automatically neutralizes the global "Overwrite" rule and forces a `_converted` suffix if the output path collides with the exact source file path (using case-insensitive absolute path matching), to prevent accidental overwriting of original files (excluding hardware failure, system errors, or power loss).
 
 **Automation and Convenience:**
-- **Automated Power Management:** Set your PC to Sleep, Hibernate, or Shut down after completing a long queue. Includes a **60-second cancelable safety countdown** and smart session resets to prevent accidental shutdowns.
+- **Automated Power Management (Windows only):** Set your PC to Sleep, Hibernate, or Shut down after completing a long queue. Includes a **60-second cancelable safety countdown** and smart session resets to prevent accidental shutdowns.
 - **Settings Persistence:** Your preferences (sliders, positions, themes) are saved and restored between sessions.
 - Option to delete original files after success.
 - Option to open the output folder upon completion.
@@ -156,11 +156,6 @@ The application analyzes your system at startup and selects the most suitable en
 sudo snap connect simple-video-converter:removable-media
 ```
 
-⚠️ **Note on Power Management:** Because of strict confinement, to allow the application to automatically shut down your Linux PC after a conversion queue, you must grant the permission by running this command once in your terminal:
-
-```bash
-sudo snap connect simple-video-converter:shutdown
-```
 
 ## Target Audience
 
