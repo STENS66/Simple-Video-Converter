@@ -100,7 +100,7 @@ L'application **Simple Video Converter** propose une interface utilisateur clair
 - **Protection anti-écrasement stricte :** Neutralise automatiquement la règle d'écrasement global (« Écraser ») et force l'ajout du suffixe `_converted` si le chemin de destination entre en collision exacte avec le fichier source (comparaison absolue insensible à la casse), afin d'éviter tout écrasement accidentel des fichiers originaux (hors panne matérielle, erreur système ou coupure de courant).
 
 **Automatisation et commodité :**
-- **Gestion automatisée de l'alimentation :** Programmez votre PC pour se mettre en Veille, Hibernation ou s'Éteindre à la fin d'une longue file d'attente. Inclut un compte à rebours de **sécurité de 60 secondes** annulable et une réinitialisation intelligente à chaque session pour éviter les accidents.
+- **Gestion automatisée de l'alimentation (Windows uniquement) :** Programmez votre PC pour se mettre en Veille, Hibernation ou s'Éteindre à la fin d'une longue file d'attente. Inclut un compte à rebours de **sécurité de 60 secondes** annulable et une réinitialisation intelligente à chaque session pour éviter les accidents.
 - **Persistance des réglages :** Vos préférences (sliders, positions, thèmes) sont sauvegardées et restaurées entre les sessions.
 - Option de supprimer les fichiers originaux après succès.
 - Option d'ouvrir le dossier de sortie à la fin.
@@ -156,11 +156,6 @@ L'application analyse votre système au démarrage et sélectionne le moteur le 
 sudo snap connect simple-video-converter:removable-media
 ```
 
-⚠️ **Note concernant la gestion de l'alimentation :** En raison du confinement strict, pour autoriser l'application à éteindre automatiquement votre PC Linux à la fin d'une conversion, vous devez accorder la permission en exécutant cette commande une seule fois dans votre terminal :
-
-```bash
-sudo snap connect simple-video-converter:shutdown
-```
 
 ## Public cible
 
